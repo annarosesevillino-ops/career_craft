@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">Career Craft</string>
+
+    <!-- OpenRouter API key removed for security -->
+    <string name="openrouter_apikey"></string>
+
+    <!-- Navigation Titles -->
+    <string name="home">Home</string>
+    <string name="resume">Resume</string>
+    <string name="interview">Interview</string>
+    <string name="profile">Profile</string>
+
+    <!-- Login & Signup -->
+    <string name="welcome_to_careercraft">Welcome to CareerCraft</string>
+    <string name="hint_email">Email</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_sign_in">Sign In</string>
+    <string name="don_t_have_an_account_sign_up">Don’t have an account? Sign up</string>
+    <string name="create_account">Create Account</string>
+    <string name="create_account_text">Create Your Account</string>
+    <string name="full_name">Full Name</string>
+    <string name="email_address">Email Address</string>
+    <string name="password">Password</string>
+    <string name="sign_up">Sign Up</string>
+
+    <!-- Home -->
+    <string name="welcome">Welcome!</string>
+    <string name="resumes">Resumes: 4</string>
+    <string name="interviews">Interviews: 5</string>
+    <string name="resume_builder">Resume Builder</string>
+
+    <!-- Resume Builder -->
+    <string name="save_resume">Save Resume</string>
+    <string name="professional_summary">Professional Summary</string>
+    <string name="phone_number">Phone Number</string>
+
+    <!-- Interview -->
+    <string name="mock_interviews">Mock Interviews</string>
+    <string name="general_interview_beginner">General Interview - Beginner</string>
+    <string name="technical_interview_intermediate">Technical Interview - Intermediate</string>
+    <string name="beginner_15_20_minutes">Beginner • 15–20 minutes</string>
+
+    <!-- Profile -->
+    <string name="profile_settings">Profile Settings</string>
+    <string name="todo">TODO</string>
+    <string name="get_started">Get Started</string>
+
+    <!-- Profile Screen Strings -->
+    <string name="profile_picture">Profile picture</string>
+    <string name="edit_profile">Edit Profile</string>
+    <string name="notification_settings">Notification Settings</string>
+    <string name="job_alerts">Job Alerts</string>
+    <string name="job_alerts_description">Get notified about new job opportunities</string>
+    <string name="interview_reminders">Interview Reminders</string>
+    <string name="interview_reminders_description">Reminders for upcoming interviews</string>
+    <string name="skill_updates">Skill Updates</string>
+    <string name="skill_updates_description">Tips and resources to improve your skills</string>
+    <string name="weekly_reports">Weekly Reports</string>
+    <string name="weekly_reports_description">Summary of your progress and activities</string>
+
+    <!-- Card layout -->
+    <string name="interview_type">Interview Type</string>
+    <string name="difficulty">Difficulty</string>
+    <string name="help_and_support">Help and Support</string>
+    <string name="user_name">User Name</string>
+    <string name="user_email_com">user@email.com</string>
+    <string name="logout">Logout</string>
+    <string name="privacy_and_security">Privacy and Security</string>
+    <string name="notifications">Notifications</string>
+</resources>

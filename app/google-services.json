@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "183512903692",
+    "firebase_url": "https://career-craft-ae65c-default-rtdb.firebaseio.com",
+    "project_id": "career-craft-ae65c",
+    "storage_bucket": "career-craft-ae65c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:183512903692:android:a51be33f74fccfa1c5be29",
+        "android_client_info": {
+          "package_name": "com.example.careercraft"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUzi-v_yDWJdzvC_zeSXOe71-whGYPEW8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

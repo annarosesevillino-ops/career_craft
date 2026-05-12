@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="black">#FF000000</color>
+    <color name="primary">#1B3C53</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primaryColor">#0C1833</color>
+    <color name="accentColor">#5E5CE6</color>
+    <color name="buttonColor">#4E9DD9</color>
+    <color name="purple_500">#9C27B0</color>
+    <color name="dark_blue">#E20A0E2A</color>
+    <color name="buttonBlue">#6CA6CF</color>
+    <color name="textLight">#B0BEC5</color>
+
+</resources>

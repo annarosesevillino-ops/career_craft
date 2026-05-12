@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Allow cleartext traffic for API calls -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">generativelanguage.googleapis.com</domain>
+    </domain-config>
+
+    <!-- Base configuration for other domains -->
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

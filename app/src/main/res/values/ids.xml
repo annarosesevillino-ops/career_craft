@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="tv_resume_builder" type="id"/>
+    <item name="tv_interview_count" type="id"/>
+    <item name="tv_resume_count" type="id"/>
+    <item name="tv_welcome" type="id"/>
+    <item name="btn_submit" type="id"/>
+</resources>
